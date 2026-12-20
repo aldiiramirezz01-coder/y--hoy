@@ -1,0 +1,12 @@
+
+{
+  "name": "Y HOY",
+  "short_name": "Y HOY",
+  "description": "Tu lugar para encontrar inspiración e ideas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10182f",
+  "theme_color": "#10182f",
+  "orientation": "portrait"
+}
